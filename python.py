@@ -1,0 +1,66 @@
+# def make_counter():
+#     count = 0
+
+#     def increment():
+#         nonlocal count
+#         count += 1
+#         return count
+
+#     return increment
+
+# counter = make_counter()
+
+# print(counter())
+# print(counter())
+# print(counter())
+
+
+# count=0
+# def increment():
+#     global count
+#     count +=1
+#     return count
+# print(increment())
+
+# # print("hello world ")   3po
+# number=1
+# square=lambda number : number-number
+# print(square(5))
+
+# answer=lambda s: "a" if s>75 else "b" if s>80 else "fail"
+# print(answer(34))
+
+# answer=lambda s:"odd" if s%2==0 else "even"
+# print(answer(1))
+
+# import math as m
+# print(m.sqrt(100))
+# print(m.ceil(1.4))
+
+# import datetime 
+# a=datetime.date.today()
+# print(a)
+
+# import calendar
+# year = int(input("Enter a year: "))
+# if calendar.isleap(year):
+#     print(f"{year} is a leap year.")
+# else:
+#     print(f"{year} is not a leap year.")
+
+marks=[1,4,97,93]
+print(marks.append(78))
+print(marks)
+marks.insert(1,2)
+print(marks)
+marks.remove(2)
+print(marks)
+marks.extend([1,2])
+print(marks)
+marks.pop(0)
+print(marks)
+print(marks.index(1))
+print(marks.count(1))
+marks.reverse()
+marks.sort()
+print(marks)
