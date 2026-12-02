@@ -64,3 +64,22 @@ print(marks.count(1))
 marks.reverse()
 marks.sort()
 print(marks)
+
+import copy 
+number=[30,20,[10,30],40]
+newlist=copy.deepcopy(number)
+number[1]=70
+number[2][0]=50
+print(newlist)
+print(number)
+
+matrix=[[1,2,3],
+        [4,5,6],
+        [7,8,9]]
+
+for i in range(len(matrix)):
+    cout=0
+    for j in range(len(matrix[i])):
+        cout=cout+matrix[i][j]
+    print(cout)
+    
