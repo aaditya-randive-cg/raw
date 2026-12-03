@@ -37,10 +37,10 @@ function key(g){
 }
 
 l
-let inp=document.getElementById("aazz")
-inp.addEventListener("c",fun)
-let cout=document.getElementById("co")
-function fun(){
-    console.log(e.target.values)
-    continue 
-}
+// let inp=document.getElementById("aazz")
+// inp.addEventListener("c",fun)
+// let cout=document.getElementById("co")
+// function fun(){
+//     console.log(e.target.values)
+//     continue 
+// }

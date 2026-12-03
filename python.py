@@ -48,38 +48,68 @@
 # else:
 #     print(f"{year} is not a leap year.")
 
-marks=[1,4,97,93]
-print(marks.append(78))
-print(marks)
-marks.insert(1,2)
-print(marks)
-marks.remove(2)
-print(marks)
-marks.extend([1,2])
-print(marks)
-marks.pop(0)
-print(marks)
-print(marks.index(1))
-print(marks.count(1))
-marks.reverse()
-marks.sort()
-print(marks)
+# marks=[1,4,97,93]
+# print(marks.append(78))
+# print(marks)
+# marks.insert(1,2)
+# print(marks)
+# marks.remove(2)
+# print(marks)
+# marks.extend([1,2])
+# print(marks)
+# marks.pop(0)
+# print(marks)
+# print(marks.index(1))
+# print(marks.count(1))
+# marks.reverse()
+# marks.sort()
+# print(marks)
 
-import copy 
-number=[30,20,[10,30],40]
-newlist=copy.deepcopy(number)
-number[1]=70
-number[2][0]=50
-print(newlist)
-print(number)
+# import copy 
+# number=[30,20,[10,30],40]
+# newlist=copy.deepcopy(number)
+# number[1]=70
+# number[2][0]=50
+# print(newlist)
+# print(number)
 
-matrix=[[1,2,3],
-        [4,5,6],
-        [7,8,9]]
+# matrix=[[1,2,3],
+#         [4,5,6],
+#         [7,8,9]]
 
-for i in range(len(matrix)):
-    cout=0
-    for j in range(len(matrix[i])):
-        cout=cout+matrix[i][j]
-    print(cout)
-    
+# for i in range(len(matrix)):
+#     cout=0
+#     for j in range(len(matrix[i])):
+#         cout=cout+matrix[i][j]
+#     print(cout)
+
+row=int(input("enter rows"))
+col=int(input("enter column"))
+matrix=[]
+for i in range(row):
+    lst=[]
+    for j in range(col):
+        element=int(input(f"enter element {i,j}"))
+        lst.append(element)
+    matrix.append(lst)
+
+for i in range(row):
+        print(matrix[i])
+
+
+row=int(input("enter rows"))
+col=int(input("enter column"))
+matrix=[]
+for i in range(row):
+    lst=[]
+    for j in range(col):
+        element=int(input(f"enter element {i,j}"))
+        lst.append(element)
+    matrix.append(lst)
+
+for i in range(row):
+        for j in range(col):
+            print(matrix[i][j],end=" ")
+        print()
+()
+        
