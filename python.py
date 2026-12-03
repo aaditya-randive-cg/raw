@@ -83,33 +83,42 @@
 #         cout=cout+matrix[i][j]
 #     print(cout)
 
-row=int(input("enter rows"))
-col=int(input("enter column"))
-matrix=[]
-for i in range(row):
-    lst=[]
-    for j in range(col):
-        element=int(input(f"enter element {i,j}"))
-        lst.append(element)
-    matrix.append(lst)
+# row=int(input("enter rows"))
+# col=int(input("enter column"))
+# matrix=[]
+# for i in range(row):
+#     lst=[]
+#     for j in range(col):
+#         element=int(input(f"enter element {i,j}"))
+#         lst.append(element)
+#     matrix.append(lst)
 
-for i in range(row):
-        print(matrix[i])
+# for i in range(row):
+#         print(matrix[i])
 
 
-row=int(input("enter rows"))
-col=int(input("enter column"))
-matrix=[]
-for i in range(row):
-    lst=[]
-    for j in range(col):
-        element=int(input(f"enter element {i,j}"))
-        lst.append(element)
-    matrix.append(lst)
+# row=int(input("enter rows"))
+# col=int(input("enter column"))
+# matrix=[]
+# for i in range(row):
+#     lst=[]
+#     for j in range(col):
+#         element=int(input(f"enter element {i,j}"))
+#         lst.append(element)
+#     matrix.append(lst)
 
-for i in range(row):
-        for j in range(col):
-            print(matrix[i][j],end=" ")
-        print()
-()
-        
+# for i in range(row):
+#         for j in range(col):
+#             print(matrix[i][j],end=" ")
+#         print()      
+
+a={10,20}
+a.remove(10)
+a.clear()
+print(a)
+a.discard(20)
+print(a)
+a.add(10)
+a.update([20])
+a.pop()
+print(a)
