@@ -685,53 +685,121 @@
 //     let product=cart[i]
 //     console.log(product.name,product.price)
 // }
-const students=[
-    {name:"dhyey",marks:75},
-    {name:"a",marks:85},
-    {name:"z",marks:78}
-]
-let heigth=0
-for(let i=0;i<students.length;i++){
-    let studentData=students[i]
-    if(studentData.marks>heigth){
-        heigth=studentData.marks
-    }
-}console.log(heigth)
-const profile={
-    username:"gurav",
-    password:"1",
-    age:3   
-}
-console.log("address" in profile)
-console.log("age" in profile)
+// const students=[
+//     {name:"dhyey",marks:75},
+//     {name:"a",marks:85},
+//     {name:"z",marks:78}
+// ]
+// let heigth=0
+// for(let i=0;i<students.length;i++){
+//     let studentData=students[i]
+//     if(studentData.marks>heigth){
+//         heigth=studentData.marks
+//     }
+// }console.log(heigth)
+// const profile={
+//     username:"gurav",
+//     password:"1",
+//     age:3   
+// }
+// console.log("address" in profile)
+// console.log("age" in profile)
 
-console.log(profile.hasOwnProperty("password"))
-let keys=Object.keys(profile)
-console.log(keys)
-let valu=Object.values(profile)
-console.log(valu)
-let x=Object.entries(profile)
-console.log(x)
+// console.log(profile.hasOwnProperty("password"))
+// let keys=Object.keys(profile)
+// console.log(keys)
+// let valu=Object.values(profile)
+// console.log(valu)
+// let x=Object.entries(profile)
+// console.log(x)
 
-const product={
-    name:"iphone 18 pro",
-    price:4700000,
-    di:10,
-    final: function(){
-        let final=this.price-(this.price*this.di/100)
-        return final
-    }
-}
-console.log(product.name,product.final())
+// const product={
+//     name:"iphone 18 pro",
+//     price:4700000,
+//     di:10,
+//     final: function(){
+//         let final=this.price-(this.price*this.di/100)
+//         return final
+//     }
+// }
+// console.log(product.name,product.final())
 
-const data={
-    name:"adarsh",
-    last:"sharma"
-}
+// const data={
+//     name:"adarsh",
+//     last:"sharma"
+// }
 
-const menu={
-    10:"pizza",
-    9:"dosa",
-    name:"madras cafe"
-}
-console.log(Object.keys(menu))
+// const menu={
+//     10:"pizza",
+//     9:"dosa",
+//     name:"madras cafe"
+// }
+// console.log(Object.keys(menu))
+
+// const a={
+//     name:"rajesh",
+// }
+// let z=a
+// z.name="rakesh"
+// console.log(a)
+
+// const  arr1=["ahish","akash","anand"]
+// let arr2=arr1
+// console.log(arr1)
+// arr2.reverse()
+// arr1.sort().reverse()
+// console.log(arr1)
+
+// let a=1
+// let z=4
+// z=14
+// console.log(a)
+
+// function greet(name){
+//     name="sham"
+// }
+// const user="ram"
+// greet(user)
+
+// function test(b){
+//     b=20
+// }
+// function greet(){
+//     students.name="sham"
+// }
+
+// const user={
+//     name ="ram"
+// }
+// greet(user)
+// console.log(user)
+
+// const user={
+//     name:"ram"
+// }
+// greet(user)
+
+// const test=function(arr){
+//     arr[1]=99
+//     arr.push(100)
+// }
+// let nums=[10,20,30,40]
+
+
+
+// let greetmsg="Hell"
+// greetmsg[0]="h"
+// console.log(greetmsg)
+// let pet="cat"
+// let lound=pet.toUpperCase()
+// console.log(pet,lound)
+
+
+// let arr=[1,2]
+// arr[1]=4
+// console.log(arr)
+
+let arr=[1,4]
+Object.freeze(arr)
+console.log(arr)
+         

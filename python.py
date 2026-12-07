@@ -112,13 +112,18 @@
 #             print(matrix[i][j],end=" ")
 #         print()      
 
-a={10,20}
-a.remove(10)
-a.clear()
-print(a)
-a.discard(20)
-print(a)
-a.add(10)
-a.update([20])
+a={10,20,30,40}
 a.pop()
+# a.remove(10)
+# a.clear()
+# print(a)
+# a.discard(20)
+# print(a)
+# a.add(10)
+# a.update([20])
+# a.pop()
 print(a)
+
+students={"a":"za","z":"a"}
+for a in students:
+    print(a)
