@@ -122,8 +122,28 @@ a.pop()
 # a.add(10)
 # a.update([20])
 # a.pop()
-print(a)
+# print(a)
 
-students={"a":"za","z":"a"}
-for a in students:
-    print(a)
+# students={"a":"za","z":"a"}
+# for a in students:
+#     print(a)
+
+person={"name":"arun","age":19,1:"hi"}
+# print(person)
+# print(person.get("greet","custom"))
+# print(person.get("name","custom"))
+# person.update({"age":1})
+# print(person)
+person.update({"course":["python",{"marks":92}]})
+print(person["course"][1]["marks"])
+print(person.pop("course","missing keyy"))
+print(person.popitem())
+print(person)
+for keys in person:
+    print(keys)
+
+for values in person.values():
+    print(values)
+
+for keys,values in person.items():
+    print(keys,values)
